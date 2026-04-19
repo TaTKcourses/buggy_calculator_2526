@@ -15,7 +15,9 @@ def main():
     print(f"{divide(10, 0)=}")
     print(f"{divide(0, 0)=}")
     print(f"{utils.is_even(7)=}")
+    print(f"{utils.is_even(0)=}")
     print(f"{utils.factorial(5)=}")
+    print(f"{utils.factorial(10)=}")
 
 
 if __name__ == "__main__":
