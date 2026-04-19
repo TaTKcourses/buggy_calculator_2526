@@ -3,11 +3,11 @@ def add(a, b):
 
 
 def subtract(a, b):
-    return abs(a - b)
+    return a - b
 
 
 def multiply(a, b):
-    return int(a) * b
+    return a * b
 
 
 def divide(a, b):
