@@ -6,7 +6,7 @@ def main():
     print("Calculator Test")
     print(f"{add(5, 3)=}")
     print(f"{subtract(10, 4)=}")
-    print(f"{multiply(5, 3)=}")
+    print(f"{multiply(5.3, 3)=}")
     print(f"{divide(8, 4)=}")
     print(f"{utils.is_even(7)=}")
     print(f"{utils.factorial(5)=}")
