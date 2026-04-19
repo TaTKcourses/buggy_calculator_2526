@@ -4,7 +4,7 @@ def is_even(n):
     :param n:
     :return:
     """
-    return n % 2 == 1
+    return n % 2 == 0
 
 
 def factorial(n):
