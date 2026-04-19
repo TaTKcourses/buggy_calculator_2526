@@ -4,7 +4,7 @@ def is_even(n):
     :param n:
     :return:
     """
-    return n % 2 == 1
+    return n % 2 == 0
 
 
 def factorial(n):
@@ -13,8 +13,11 @@ def factorial(n):
     :param n:
     :return:
     """
+    if n < 0:
+        raise ValueError("Factorial is not defined for negative numbers")
+    
     result = 1
     while n > 0:
-        result = result * (n - 1)
+        result = result * n
         n = n - 1
     return result
