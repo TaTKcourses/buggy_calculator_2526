@@ -8,13 +8,8 @@ def is_even(n):
 
 
 def factorial(n):
-    """
-    calulates n!
-    :param n:
-    :return:
-    """
     result = 1
     while n > 0:
-        result = result * (n - 1)
+        result = result * n
         n = n - 1
     return result
